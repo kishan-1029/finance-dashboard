@@ -1,0 +1,21 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+input, select {
+  margin: 5px;
+  padding: 8px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+}
+
+h1 {
+  text-align: center;
+}
